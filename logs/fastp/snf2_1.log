@@ -30,4 +30,4 @@ JSON report: results/trimmed/snf2_1.fastp.json
 HTML report: results/trimmed/snf2_1.fastp.html
 
 fastp -i /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_1.fastq.gz -o results/trimmed/snf2_1.fastq.gz -q 20 -l 30 -j results/trimmed/snf2_1.fastp.json -h results/trimmed/snf2_1.fastp.html -w 2 
-fastp v1.4.0, time used: 15 seconds
+fastp v1.4.0, time used: 13 seconds

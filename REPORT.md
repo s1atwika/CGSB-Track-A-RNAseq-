@@ -99,6 +99,30 @@ rerun because its parameters had changed.
 | Experiment 1 | 1 | 0.05 | 136 |
 | Experiment 2 | 1 | 0.01 | 102 |
 
+### PCA and volcano plots
+
+The following plots compare the default analysis and the two
+parameter experiments.
+
+<table>
+<tr><th>Analysis</th><th>PCA plot</th><th>Volcano plot</th></tr>
+<tr>
+<td>Default</td>
+<td><img src="final_submission/figures/png/default_pca.png" width="300"></td>
+<td><img src="final_submission/figures/png/default_volcano.png" width="300"></td>
+</tr>
+<tr>
+<td>LFC threshold = 1</td>
+<td><img src="final_submission/figures/png/lfc_pca.png" width="300"></td>
+<td><img src="final_submission/figures/png/lfc_volcano.png" width="300"></td>
+</tr>
+<tr>
+<td>padj = 0.01</td>
+<td><img src="final_submission/figures/png/padj001_pca.png" width="300"></td>
+<td><img src="final_submission/figures/png/padj001_volcano.png" width="300"></td>
+</tr>
+</table>
+
 SNF2 remained strongly downregulated in all three analyses, with a
 log2 fold change of approximately -10.14. The number of significant
 genes depended on the parameter settings. A genome-wide overlap
@@ -144,10 +168,19 @@ and all. SLURM job 47207 executed these two jobs, generated the
 expected MultiQC HTML report, completed 2 of 2 steps, and exited
 successfully with exit code 0:0.
 
-Thus, the v9 workflow targets were completed across the two-job
-recovery sequence, rather than in one uninterrupted 29-step batch
-job. The v9 batch script and both SLURM logs are preserved in
-final_submission/evidence/.
+The 47206/47207 sequence documents the MultiQC filename-collision
+troubleshooting and confirms that the corrected MultiQC rule generated
+the expected report. The definitive version-compliant full run was
+then submitted as SLURM job 47208 using
+run_snakemake_v9_full.sbatch and Snakemake 9.24.0. Its dry-run
+predicted 29 jobs, and the batch execution completed all 29 of 29
+workflow steps in one uninterrupted run. SLURM accounting reported
+COMPLETED with exit code 0:0 (elapsed time 1 minute 22 seconds).
+The script and full SLURM output are preserved in
+final_submission/evidence/run_snakemake_v9_full.sbatch and
+final_submission/evidence/slurm-v9-full-47208.out, respectively.
+The final per-rule logs and MultiQC report were also refreshed from
+this run.
 
 The repository also includes the original batch script, per-rule
 logs, MultiQC report, DAG and rulegraph in PDF and DOT formats.
@@ -156,10 +189,11 @@ logs, MultiQC report, DAG and rulegraph in PDF and DOT formats.
 
 The initial full pipeline execution (SLURM job 47174) used
 Snakemake 7.32.4. The assignment handout specifies Snakemake 8 or
-later. A subsequent HPC execution used Snakemake 9.24.0, satisfying
-this version requirement. The v9 execution is documented above,
-including the MultiQC filename collision and successful recovery
-through SLURM job 47207.
+later. The definitive full HPC execution, SLURM job 47208, used
+Snakemake 9.24.0 and completed all 29 workflow steps successfully,
+satisfying this version requirement. The earlier jobs 47206 and
+47207 are retained in the execution history as troubleshooting and
+MultiQC recovery evidence; job 47208 is the final full-run evidence.
 
 Other limitations include potential Salmon strand-bias warnings in
 all samples and the absence of sample labels on the PCA plot.

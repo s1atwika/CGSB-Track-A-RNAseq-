@@ -1,0 +1,511 @@
+Snakemake version:
+9.24.0
+Config file config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-15 19:58:54
+  Workflow ID: 1fe74707-b742-4ca8-a6c2-1f5c9204fe86
+  Platform: Linux-5.15.0-1073-nvidia-x86_64-with-glibc2.35
+  Host: dgxb
+  User: se24ucab010
+  Snakemake version: 9.24.0
+  Python version: 3.15.1 | packaged by conda-forge | (main, Oct 21 2026, 19:28:50) [GCC 15.3.0]
+  Command: /dgxa_home/se24ucab010/miniconda3/envs/cgsb/bin/snakemake --cores 8 --software-deployment-method conda --rerun-incomplete --forceall --latency-wait 60 --config samples=/dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv reads_dir=/dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq transcriptome=/dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+  Snakefile: /dgxa_home/se24ucab010/rnaseq_snf2_project/Snakefile
+  Base directory: /dgxa_home/se24ucab010/rnaseq_snf2_project
+  Run directory: /dgxa_home/se24ucab010/rnaseq_snf2_project
+  Working directory: /dgxa_home/se24ucab010/rnaseq_snf2_project
+  Config file(s): ['config.yaml']
+  Config MD5: a957c5b0a22f06f8e27cdaed869e8615
+
+Building DAG of jobs...
+Your conda installation is not configured to use strict channel priorities. This is however important for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job             count
+------------  -------
+fastp              12
+salmon_index        1
+tx2gene             1
+salmon_quant       12
+deseq2              1
+multiqc             1
+all                 1
+total              29
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Tue Dec 15 19:58:57 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_1.fastq.gz
+    output: results/trimmed/WT_1.fastq.gz, results/trimmed/WT_1.fastp.json, results/trimmed/WT_1.fastp.html
+    log: logs/fastp/WT_1.log
+    jobid: 3
+    reason: Forced execution
+    wildcards: sample=WT_1
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 19:58:57 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_6.fastq.gz
+    output: results/trimmed/WT_6.fastq.gz, results/trimmed/WT_6.fastp.json, results/trimmed/WT_6.fastp.html
+    log: logs/fastp/WT_6.log
+    jobid: 14
+    reason: Forced execution
+    wildcards: sample=WT_6
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 19:58:57 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_4.fastq.gz
+    output: results/trimmed/snf2_4.fastq.gz, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_4.fastp.html
+    log: logs/fastp/snf2_4.log
+    jobid: 22
+    reason: Forced execution
+    wildcards: sample=snf2_4
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 19:58:57 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_5.fastq.gz
+    output: results/trimmed/snf2_5.fastq.gz, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_5.fastp.html
+    log: logs/fastp/snf2_5.log
+    jobid: 24
+    reason: Forced execution
+    wildcards: sample=snf2_5
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:05 2026]
+Finished jobid: 3 (Rule: fastp)
+1 of 29 steps (3%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:05 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_7.fastq.gz
+    output: results/trimmed/snf2_7.fastq.gz, results/trimmed/snf2_7.fastp.json, results/trimmed/snf2_7.fastp.html
+    log: logs/fastp/snf2_7.log
+    jobid: 26
+    reason: Forced execution
+    wildcards: sample=snf2_7
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:10 2026]
+Finished jobid: 24 (Rule: fastp)
+2 of 29 steps (7%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:10 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_5.fastq.gz
+    output: results/trimmed/WT_5.fastq.gz, results/trimmed/WT_5.fastp.json, results/trimmed/WT_5.fastp.html
+    log: logs/fastp/WT_5.log
+    jobid: 12
+    reason: Forced execution
+    wildcards: sample=WT_5
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:11 2026]
+Finished jobid: 22 (Rule: fastp)
+3 of 29 steps (10%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:12 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_4.fastq.gz
+    output: results/trimmed/WT_4.fastq.gz, results/trimmed/WT_4.fastp.json, results/trimmed/WT_4.fastp.html
+    log: logs/fastp/WT_4.log
+    jobid: 10
+    reason: Forced execution
+    wildcards: sample=WT_4
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:14 2026]
+Finished jobid: 14 (Rule: fastp)
+4 of 29 steps (14%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:14 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_3.fastq.gz
+    output: results/trimmed/WT_3.fastq.gz, results/trimmed/WT_3.fastp.json, results/trimmed/WT_3.fastp.html
+    log: logs/fastp/WT_3.log
+    jobid: 8
+    reason: Forced execution
+    wildcards: sample=WT_3
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:20 2026]
+Finished jobid: 26 (Rule: fastp)
+5 of 29 steps (17%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:20 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_2.fastq.gz
+    output: results/trimmed/WT_2.fastq.gz, results/trimmed/WT_2.fastp.json, results/trimmed/WT_2.fastp.html
+    log: logs/fastp/WT_2.log
+    jobid: 6
+    reason: Forced execution
+    wildcards: sample=WT_2
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 19:59:21 2026]
+Finished jobid: 12 (Rule: fastp)
+6 of 29 steps (21%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:21 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_3.fastq.gz
+    output: results/trimmed/snf2_3.fastq.gz, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_3.fastp.html
+    log: logs/fastp/snf2_3.log
+    jobid: 20
+    reason: Forced execution
+    wildcards: sample=snf2_3
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:25 2026]
+Finished jobid: 8 (Rule: fastp)
+7 of 29 steps (24%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:25 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_1.fastq.gz
+    output: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_1.fastp.html
+    log: logs/fastp/snf2_1.log
+    jobid: 16
+    reason: Forced execution
+    wildcards: sample=snf2_1
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:25 2026]
+Finished jobid: 10 (Rule: fastp)
+8 of 29 steps (28%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:25 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_2.fastq.gz
+    output: results/trimmed/snf2_2.fastq.gz, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_2.fastp.html
+    log: logs/fastp/snf2_2.log
+    jobid: 18
+    reason: Forced execution
+    wildcards: sample=snf2_2
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Select jobs to execute...
+[Tue Dec 15 19:59:30 2026]
+Finished jobid: 6 (Rule: fastp)
+9 of 29 steps (31%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:30 2026]
+localrule tx2gene:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/tx2gene.tsv
+    jobid: 27
+    reason: Forced execution
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Tue Dec 15 19:59:32 2026]
+Finished jobid: 27 (Rule: tx2gene)
+10 of 29 steps (34%) done
+[Tue Dec 15 19:59:32 2026]
+Finished jobid: 20 (Rule: fastp)
+11 of 29 steps (38%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:32 2026]
+localrule salmon_index:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/salmon_index
+    log: logs/salmon_index.log
+    jobid: 4
+    reason: Forced execution
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 19:59:36 2026]
+Finished jobid: 4 (Rule: salmon_index)
+12 of 29 steps (41%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:36 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_6.fastq.gz, results/salmon_index
+    output: results/salmon/WT_6/quant.sf, results/salmon/WT_6/aux_info/meta_info.json
+    log: logs/salmon/WT_6.log
+    jobid: 13
+    reason: Forced execution
+    wildcards: sample=WT_6
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 19:59:36 2026]
+Finished jobid: 18 (Rule: fastp)
+13 of 29 steps (45%) done
+Select jobs to execute...
+[Tue Dec 15 19:59:38 2026]
+Finished jobid: 16 (Rule: fastp)
+14 of 29 steps (48%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:38 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_4.fastq.gz, results/salmon_index
+    output: results/salmon/WT_4/quant.sf, results/salmon/WT_4/aux_info/meta_info.json
+    log: logs/salmon/WT_4.log
+    jobid: 9
+    reason: Forced execution
+    wildcards: sample=WT_4
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:40 2026]
+Finished jobid: 13 (Rule: salmon_quant)
+15 of 29 steps (52%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:40 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_5.fastq.gz, results/salmon_index
+    output: results/salmon/WT_5/quant.sf, results/salmon/WT_5/aux_info/meta_info.json
+    log: logs/salmon/WT_5.log
+    jobid: 11
+    reason: Forced execution
+    wildcards: sample=WT_5
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:41 2026]
+Finished jobid: 9 (Rule: salmon_quant)
+16 of 29 steps (55%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:41 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_7.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_7/quant.sf, results/salmon/snf2_7/aux_info/meta_info.json
+    log: logs/salmon/snf2_7.log
+    jobid: 25
+    reason: Forced execution
+    wildcards: sample=snf2_7
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:43 2026]
+Finished jobid: 11 (Rule: salmon_quant)
+17 of 29 steps (59%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:43 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_3.fastq.gz, results/salmon_index
+    output: results/salmon/WT_3/quant.sf, results/salmon/WT_3/aux_info/meta_info.json
+    log: logs/salmon/WT_3.log
+    jobid: 7
+    reason: Forced execution
+    wildcards: sample=WT_3
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:45 2026]
+Finished jobid: 25 (Rule: salmon_quant)
+18 of 29 steps (62%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:45 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_5.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_5/quant.sf, results/salmon/snf2_5/aux_info/meta_info.json
+    log: logs/salmon/snf2_5.log
+    jobid: 23
+    reason: Forced execution
+    wildcards: sample=snf2_5
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:45 2026]
+Finished jobid: 7 (Rule: salmon_quant)
+19 of 29 steps (66%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:45 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_2.fastq.gz, results/salmon_index
+    output: results/salmon/WT_2/quant.sf, results/salmon/WT_2/aux_info/meta_info.json
+    log: logs/salmon/WT_2.log
+    jobid: 5
+    reason: Forced execution
+    wildcards: sample=WT_2
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:47 2026]
+Finished jobid: 23 (Rule: salmon_quant)
+20 of 29 steps (69%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:47 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_4/quant.sf, results/salmon/snf2_4/aux_info/meta_info.json
+    log: logs/salmon/snf2_4.log
+    jobid: 21
+    reason: Forced execution
+    wildcards: sample=snf2_4
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:47 2026]
+Finished jobid: 5 (Rule: salmon_quant)
+21 of 29 steps (72%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:47 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_1/quant.sf, results/salmon/snf2_1/aux_info/meta_info.json
+    log: logs/salmon/snf2_1.log
+    jobid: 15
+    reason: Forced execution
+    wildcards: sample=snf2_1
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:50 2026]
+Finished jobid: 21 (Rule: salmon_quant)
+22 of 29 steps (76%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:50 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_1.fastq.gz, results/salmon_index
+    output: results/salmon/WT_1/quant.sf, results/salmon/WT_1/aux_info/meta_info.json
+    log: logs/salmon/WT_1.log
+    jobid: 2
+    reason: Forced execution
+    wildcards: sample=WT_1
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:50 2026]
+Finished jobid: 15 (Rule: salmon_quant)
+23 of 29 steps (79%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:50 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_2.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_2/quant.sf, results/salmon/snf2_2/aux_info/meta_info.json
+    log: logs/salmon/snf2_2.log
+    jobid: 17
+    reason: Forced execution
+    wildcards: sample=snf2_2
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+Select jobs to execute...
+[Tue Dec 15 19:59:52 2026]
+Finished jobid: 2 (Rule: salmon_quant)
+24 of 29 steps (83%) done
+Execute 1 jobs...
+
+[Tue Dec 15 19:59:52 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_3.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_3/quant.sf, results/salmon/snf2_3/aux_info/meta_info.json
+    log: logs/salmon/snf2_3.log
+    jobid: 19
+    reason: Forced execution
+    wildcards: sample=snf2_3
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 19:59:53 2026]
+Finished jobid: 17 (Rule: salmon_quant)
+25 of 29 steps (86%) done
+[Tue Dec 15 19:59:54 2026]
+Finished jobid: 19 (Rule: salmon_quant)
+26 of 29 steps (90%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Tue Dec 15 19:59:54 2026]
+localrule multiqc:
+    input: results/trimmed/WT_1.fastp.json, results/trimmed/WT_2.fastp.json, results/trimmed/WT_3.fastp.json, results/trimmed/WT_4.fastp.json, results/trimmed/WT_5.fastp.json, results/trimmed/WT_6.fastp.json, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/WT_1/aux_info/meta_info.json, results/salmon/WT_2/aux_info/meta_info.json, results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_4/aux_info/meta_info.json, results/salmon/WT_5/aux_info/meta_info.json, results/salmon/WT_6/aux_info/meta_info.json, results/salmon/snf2_1/aux_info/meta_info.json, results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/snf2_3/aux_info/meta_info.json, results/salmon/snf2_4/aux_info/meta_info.json, results/salmon/snf2_5/aux_info/meta_info.json, results/salmon/snf2_7/aux_info/meta_info.json
+    output: results/multiqc/multiqc_report.html
+    log: logs/multiqc.log
+    jobid: 28
+    reason: Forced execution
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 19:59:55 2026]
+localrule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, /dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Forced execution
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/f95f8521474a91ef5a25c48edfbc17ca_
+[Tue Dec 15 20:00:00 2026]
+Finished jobid: 28 (Rule: multiqc)
+27 of 29 steps (93%) done
+[Tue Dec 15 20:00:08 2026]
+Finished jobid: 1 (Rule: deseq2)
+28 of 29 steps (97%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue Dec 15 20:00:08 2026]
+localrule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Forced execution
+    resources: tmpdir=/tmp
+[Tue Dec 15 20:00:08 2026]
+Finished jobid: 0 (Rule: all)
+29 of 29 steps (100%) done
+Complete log(s): /dgxa_home/se24ucab010/rnaseq_snf2_project/.snakemake/log/2026-12-15T195854.111675.snakemake.log

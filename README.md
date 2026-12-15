@@ -90,7 +90,17 @@ The original full pipeline run used the snakemake environment:
     conda activate snakemake
     sbatch run_snakemake.sbatch
 
-For the version-compliant Snakemake 9.24.0 execution:
+For the definitive, full version-compliant Snakemake 9.24.0 run
+(rebuilds all 29 workflow steps from the configured inputs):
+
+    sbatch run_snakemake_v9_full.sbatch
+
+The successful final execution is documented by SLURM job 47208;
+its batch script, SLURM output and per-rule logs are preserved in
+final_submission/evidence/.
+
+For an incremental Snakemake 9.24.0 rerun that updates only missing
+or outdated targets:
 
     sbatch run_snakemake_v9.sbatch
 
@@ -103,11 +113,11 @@ Rule-specific Conda environment specifications are in envs/.
 ## Software-version note
 
 The initial full HPC run (SLURM job 47174) used Snakemake 7.32.4.
-A subsequent version-compliant HPC execution used Snakemake 9.24.0,
-which satisfies the assignment requirement of Snakemake 8 or later.
-The v9 execution and its MultiQC recovery are documented in REPORT.md;
-the corresponding batch script and SLURM logs are preserved in
-final_submission/evidence/.
+The definitive full HPC run (SLURM job 47208) used Snakemake 9.24.0
+and completed all 29 workflow steps successfully. Earlier v9 jobs
+47206 and 47207 document MultiQC troubleshooting and recovery.
+See REPORT.md for the execution history and
+final_submission/evidence/ for the successful run script and logs.
 
 ## AI-use disclosure
 
