@@ -1,0 +1,69 @@
+RNA-SEQ DIFFERENTIAL EXPRESSION ANALYSIS
+WT vs snf2
+Saccharomyces cerevisiae
+
+1. DATASET
+Total samples: 12
+Wild-type samples: 6
+snf2 samples: 6
+Reference: Saccharomyces cerevisiae R64-1-1 cDNA
+Data type: Single-end RNA-seq
+
+2. DIFFERENTIAL EXPRESSION
+Genes analysed: 6571
+Total significant DEGs: 136
+Upregulated genes: 30
+Downregulated genes: 106
+Adjusted p-value cutoff: 0.05
+Log2 fold change direction: snf2 relative to WT
+
+Note: The original SLURM log does not establish which LFC-threshold
+configuration was used for the original DESeq2 run. Therefore,
+the LFC threshold is not asserted.
+
+3. GO ENRICHMENT
+Annotated background genes: 5618
+Upregulated genes analysed: 24
+Downregulated genes analysed: 99
+Eligible GO terms tested per direction: 3785
+Significant upregulated GO terms: 0
+Significant downregulated GO terms: 28
+Multiple-testing correction: Benjamini-Hochberg
+Ontology relationships propagated: is_a and part_of
+
+4. HEATMAP
+Significant genes represented: 136
+Genes displayed in main heatmap: 40
+Samples: 12
+Expression transformation: Variance stabilizing transformation
+Visualization: Row-wise Z-scores
+
+5. SAMPLE CLUSTERING
+All 12 samples included.
+Hierarchical clustering was performed using variance-stabilized
+expression profiles.
+The calculated within-group and between-group distances supported
+separation between WT and snf2 samples.
+
+6. FIGURES
+Volcano plot: figures/01_volcano.pdf
+PCA: figures/02_pca.pdf
+DEG heatmap: figures/03_DEG_heatmap_top40.pdf
+Sample dendrogram: figures/04_sample_dendrogram.pdf
+GO enrichment dotplot: figures/05_GO_downregulated_dotplot.pdf
+
+7. INTERPRETATION
+Downregulated genes are enriched for annotations associated with
+fungal-type cell wall, cell-wall organization, extracellular region,
+phosphate and polyphosphate metabolism, phosphate transport,
+and related functions.
+
+No significantly enriched GO terms were detected among
+upregulated genes after multiple-testing correction.
+
+GO categories are hierarchical and may overlap; they should not
+be interpreted as 28 independent pathways.
+
+These results indicate associations in gene-expression patterns
+and do not independently establish direct molecular mechanisms
+or causality.

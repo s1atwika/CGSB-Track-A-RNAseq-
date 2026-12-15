@@ -1,0 +1,16 @@
+# Snakemake working files
+.snakemake/
+
+# Intermediate pipeline outputs
+results/
+results_lfc1/
+logs/
+logs_lfc1/
+
+# SLURM output logs
+slurm-*.out
+
+# Temporary files
+*.tmp
+*.temp
+*~

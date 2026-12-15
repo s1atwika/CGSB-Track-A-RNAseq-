@@ -1,0 +1,48 @@
+/dgxa_home/se24ucab010/miniconda3/envs/snakemake/lib/python3.10/site-packages/google/api_core/_python_version_support.py:223: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+Config file config.yaml is extended by additional config specified via the command line.
+Building DAG of jobs...
+Job stats:
+job       count
+------  -------
+all           1
+deseq2        1
+total         2
+
+
+[Tue Dec 15 17:46:51 2026]
+rule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, /dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Params have changed since last execution
+    resources: tmpdir=/tmp
+
+[Tue Dec 15 17:46:51 2026]
+localrule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/deseq2/de_results.tsv, results/deseq2/pca.pdf, results/deseq2/volcano.pdf
+    resources: tmpdir=/tmp
+
+Job stats:
+job       count
+------  -------
+all           1
+deseq2        1
+total         2
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all
+    params have changed since last execution:
+        deseq2
+Some jobs were triggered by provenance information, see 'reason' section in the rule displays above.
+If you prefer that only modification time is used to determine whether a job shall be executed, use the command line option '--rerun-triggers mtime' (also see --help).
+If you are sure that a change for a certain output file (say, <outfile>) won't change the result (e.g. because you just changed the formatting of a script or environment definition), you can also wipe its metadata to skip such a trigger via 'snakemake --cleanup-metadata <outfile>'. 
+Rules with provenance triggered jobs: deseq2
+
+
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.
