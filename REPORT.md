@@ -62,3 +62,17 @@ The parameter files, output tables, plots and SLURM logs are retained in `final_
 - Default PCA and volcano plots: `final_submission/parameter_experiments/default/`
 - LFC-threshold experiment outputs: `final_submission/parameter_experiments/before_padj/`
 - Adjusted-p-value experiment outputs: `final_submission/parameter_experiments/padj001_corrected/`
+
+## 8. Parameter experiment plots
+
+### Default analysis
+- [Default PCA plot](final_submission/parameter_experiments/default/pca.pdf)
+- [Default volcano plot](final_submission/parameter_experiments/default/volcano.pdf)
+
+### LFC threshold = 1
+- [LFC experiment PCA plot](final_submission/parameter_experiments/before_padj/pca.pdf)
+- [LFC experiment volcano plot](final_submission/parameter_experiments/before_padj/volcano.pdf)
+
+### padj = 0.01, lfc_threshold = 1
+- [Adjusted p-value experiment PCA plot](final_submission/parameter_experiments/padj001_corrected/pca.pdf)
+- [Adjusted p-value experiment volcano plot](final_submission/parameter_experiments/padj001_corrected/volcano.pdf)
