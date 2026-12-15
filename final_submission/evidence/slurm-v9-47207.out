@@ -1,0 +1,62 @@
+Snakemake version:
+9.24.0
+Config file config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-15 19:28:25
+  Workflow ID: ccade930-0e52-43bb-b0ec-c286ff6a207b
+  Platform: Linux-5.15.0-1073-nvidia-x86_64-with-glibc2.35
+  Host: dgxb
+  User: se24ucab010
+  Snakemake version: 9.24.0
+  Python version: 3.15.1 | packaged by conda-forge | (main, Oct 21 2026, 19:28:50) [GCC 15.3.0]
+  Command: /dgxa_home/se24ucab010/miniconda3/envs/cgsb/bin/snakemake --cores 8 --software-deployment-method conda --rerun-incomplete --config samples=/dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv reads_dir=/dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq transcriptome=/dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+  Snakefile: /dgxa_home/se24ucab010/rnaseq_snf2_project/Snakefile
+  Base directory: /dgxa_home/se24ucab010/rnaseq_snf2_project
+  Run directory: /dgxa_home/se24ucab010/rnaseq_snf2_project
+  Working directory: /dgxa_home/se24ucab010/rnaseq_snf2_project
+  Config file(s): ['config.yaml']
+  Config MD5: a957c5b0a22f06f8e27cdaed869e8615
+
+Building DAG of jobs...
+Your conda installation is not configured to use strict channel priorities. This is however important for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job        count
+-------  -------
+multiqc        1
+all            1
+total          2
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue Dec 15 19:28:28 2026]
+localrule multiqc:
+    input: results/trimmed/WT_1.fastp.json, results/trimmed/WT_2.fastp.json, results/trimmed/WT_3.fastp.json, results/trimmed/WT_4.fastp.json, results/trimmed/WT_5.fastp.json, results/trimmed/WT_6.fastp.json, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/WT_1/aux_info/meta_info.json, results/salmon/WT_2/aux_info/meta_info.json, results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_4/aux_info/meta_info.json, results/salmon/WT_5/aux_info/meta_info.json, results/salmon/WT_6/aux_info/meta_info.json, results/salmon/snf2_1/aux_info/meta_info.json, results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/snf2_3/aux_info/meta_info.json, results/salmon/snf2_4/aux_info/meta_info.json, results/salmon/snf2_5/aux_info/meta_info.json, results/salmon/snf2_7/aux_info/meta_info.json
+    output: results/multiqc/multiqc_report.html
+    log: logs/multiqc.log
+    jobid: 28
+    reason: Missing output files: results/multiqc/multiqc_report.html; Code has changed since last execution
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 19:28:32 2026]
+Finished jobid: 28 (Rule: multiqc)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue Dec 15 19:28:32 2026]
+localrule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/multiqc/multiqc_report.html
+    resources: tmpdir=/tmp
+[Tue Dec 15 19:28:32 2026]
+Finished jobid: 0 (Rule: all)
+2 of 2 steps (100%) done
+Complete log(s): /dgxa_home/se24ucab010/rnaseq_snf2_project/.snakemake/log/2026-12-15T192824.939948.snakemake.log

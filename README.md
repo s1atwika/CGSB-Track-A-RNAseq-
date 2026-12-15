@@ -85,10 +85,16 @@ results/multiqc/multiqc_report.html.
 The shared raw data, reference and sample sheet must be accessible
 at the paths configured for the university cluster. From the project root:
 
+The original full pipeline run used the snakemake environment:
+
     conda activate snakemake
     sbatch run_snakemake.sbatch
 
-To run with a parameter override:
+For the version-compliant Snakemake 9.24.0 execution:
+
+    sbatch run_snakemake_v9.sbatch
+
+To run the original batch script with a parameter override:
 
     sbatch run_snakemake.sbatch path/to/my_params.yaml
 
@@ -96,11 +102,12 @@ Rule-specific Conda environment specifications are in envs/.
 
 ## Software-version note
 
-The recorded HPC execution used Snakemake 7.32.4. The assignment
-handout specifies Snakemake 8 or later. This deviation is disclosed:
-the recorded run is not claimed to have used version 8+. A compliant
-reproduction should create and validate a Snakemake 8+ environment
-before rerunning the workflow.
+The initial full HPC run (SLURM job 47174) used Snakemake 7.32.4.
+A subsequent version-compliant HPC execution used Snakemake 9.24.0,
+which satisfies the assignment requirement of Snakemake 8 or later.
+The v9 execution and its MultiQC recovery are documented in REPORT.md;
+the corresponding batch script and SLURM logs are preserved in
+final_submission/evidence/.
 
 ## AI-use disclosure
 

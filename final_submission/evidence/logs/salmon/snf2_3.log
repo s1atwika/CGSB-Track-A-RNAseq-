@@ -1,34 +1,34 @@
-[2m2026-12-15T09:42:18.762037Z[0m [33m WARN[0m [2msalmon[0m[2m:[0m --validateMappings has no effect (deprecated in salmon too): selective alignment is the default mapping mode; pass --sketch for pseudoalignment.
-[2m2026-12-15T09:42:18.764711Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading SSHash dictionary from results/salmon_index/index.ssi
-[2m2026-12-15T09:42:18.768114Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   k=31, 11411 strings
-[2m2026-12-15T09:42:18.768136Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading contig table from results/salmon_index/index.ctab
-[2m2026-12-15T09:42:18.768188Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   11411 contigs, 19577 entries, entry_width=28 bits
-[2m2026-12-15T09:42:18.768197Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading reference info from results/salmon_index/index.refinfo
-[2m2026-12-15T09:42:18.768851Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   6571 references, max_ref_len=14733
-[2m2026-12-15T09:42:18.768867Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading equivalence class table from results/salmon_index/index.ectab
-[2m2026-12-15T09:42:18.769135Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   11411 tiles, 8477 ECs, 12803 label entries
-[2m2026-12-15T09:42:18.769143Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   ref_shift=15, pos_mask=0x3fff
-[2m2026-12-15T09:42:18.794547Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"index_load" [3melapsed_s[0m[2m=[0m0.029899879
-[2m2026-12-15T09:42:18.799150Z[0m [32m INFO[0m [2mpiscem_rs::io::calibrate[0m[2m:[0m using the serial decoder: 4 threads for 1 gzip input(s) is below the 50 threads per input needed before parallel decoding adds concurrency the serial path does not already have
-[2m2026-12-15T09:42:18.799964Z[0m [32m INFO[0m [2msalmon_quant::decode[0m[2m:[0m thread execution plan [3mrequested_budget[0m[2m=[0m4 [3meffective_budget[0m[2m=[0m4 [3mmapping_threads[0m[2m=[0m4 [3mdecode_slots[0m[2m=[0m0 [3mparallel_decode[0m[2m=[0mfalse [3mreason[0m[2m=[0mPolicyDeclined
-[2m2026-12-15T09:42:18.799996Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapping reads (selective-alignment mode, 4 threads)
-[2m2026-12-15T09:42:20.051068Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapped 1362125 / 1587731 fragments (85.79%)
-[2m2026-12-15T09:42:20.051090Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"mapping" [3melapsed_s[0m[2m=[0m1.256547117
-[2m2026-12-15T09:42:20.051202Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"eff_length" [3melapsed_s[0m[2m=[0m0.000112193
-[2m2026-12-15T09:42:20.059052Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"rad_finalize" [3melapsed_s[0m[2m=[0m0.007848972
-[2m2026-12-15T09:42:20.059451Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m writing results to results/salmon/snf2_3
-[2m2026-12-15T09:42:20.059547Z[0m [33m WARN[0m [2msalmon_core::libtype[0m[2m:[0m detected a *potential* strand bias > 1% in an unstranded protocol (strand_mapping_bias = 0.5199); see lib_format_counts.json for details
-[2m2026-12-15T09:42:20.060466Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.001414469
-[2m2026-12-15T09:42:20.060482Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m deterministic: mapped 1362125 / 1587731 fragments (85.79%); quantifying from intermediate RAD
-[2m2026-12-15T09:42:20.061275Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m quantifying from RAD (salmon SA), 6571 references
-[2m2026-12-15T09:42:20.061424Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m using fragment-length distribution baked in the RAD header
-[2m2026-12-15T09:42:20.061437Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m library format under `-l A`: U (baked in RAD header)
-[2m2026-12-15T09:42:20.061489Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m single-end fragment-length term: default prior widened to mean=250.0, sd=100.0 (pass --fldMean/--fldSD to use a known distribution as given)
-[2m2026-12-15T09:42:20.237955Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m mapped 1362125 / 1587731 fragments from RAD
-[2m2026-12-15T09:42:20.243601Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"rad_read" [3melapsed_s[0m[2m=[0m0.183109472
-[2m2026-12-15T09:42:20.260433Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m EM: 5612 connected components, each iterated until it converged (median 50 iterations, most 314)
-[2m2026-12-15T09:42:20.260470Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"em_bias" [3melapsed_s[0m[2m=[0m0.016869815
-[2m2026-12-15T09:42:20.260634Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"posterior" [3melapsed_s[0m[2m=[0m0.000164912
-[2m2026-12-15T09:42:20.265255Z[0m [33m WARN[0m [2msalmon_core::libtype[0m[2m:[0m detected a *potential* strand bias > 1% in an unstranded protocol (strand_mapping_bias = 0.5199); see lib_format_counts.json for details
-[2m2026-12-15T09:42:20.266506Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.005871178
-[2m2026-12-15T09:42:20.266542Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m 1587731 fragments from intermediate RAD, 1362125 quantified (85.79%); 8905 equivalence classes
+[2m2026-12-15T13:52:12.757634Z[0m [33m WARN[0m [2msalmon[0m[2m:[0m --validateMappings has no effect (deprecated in salmon too): selective alignment is the default mapping mode; pass --sketch for pseudoalignment.
+[2m2026-12-15T13:52:12.772755Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading SSHash dictionary from results/salmon_index/index.ssi
+[2m2026-12-15T13:52:12.777860Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   k=31, 11411 strings
+[2m2026-12-15T13:52:12.777871Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading contig table from results/salmon_index/index.ctab
+[2m2026-12-15T13:52:12.777939Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   11411 contigs, 19577 entries, entry_width=28 bits
+[2m2026-12-15T13:52:12.777943Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading reference info from results/salmon_index/index.refinfo
+[2m2026-12-15T13:52:12.778616Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   6571 references, max_ref_len=14733
+[2m2026-12-15T13:52:12.778629Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading equivalence class table from results/salmon_index/index.ectab
+[2m2026-12-15T13:52:12.778915Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   11411 tiles, 8477 ECs, 12803 label entries
+[2m2026-12-15T13:52:12.778924Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   ref_shift=15, pos_mask=0x3fff
+[2m2026-12-15T13:52:12.861399Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"index_load" [3melapsed_s[0m[2m=[0m0.090476495
+[2m2026-12-15T13:52:12.889912Z[0m [32m INFO[0m [2mpiscem_rs::io::calibrate[0m[2m:[0m using the serial decoder: 4 threads for 1 gzip input(s) is below the 50 threads per input needed before parallel decoding adds concurrency the serial path does not already have
+[2m2026-12-15T13:52:12.893537Z[0m [32m INFO[0m [2msalmon_quant::decode[0m[2m:[0m thread execution plan [3mrequested_budget[0m[2m=[0m4 [3meffective_budget[0m[2m=[0m4 [3mmapping_threads[0m[2m=[0m4 [3mdecode_slots[0m[2m=[0m0 [3mparallel_decode[0m[2m=[0mfalse [3mreason[0m[2m=[0mPolicyDeclined
+[2m2026-12-15T13:52:12.893581Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapping reads (selective-alignment mode, 4 threads)
+[2m2026-12-15T13:52:14.686608Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapped 1362125 / 1587731 fragments (85.79%)
+[2m2026-12-15T13:52:14.686633Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"mapping" [3melapsed_s[0m[2m=[0m1.8252365739999998
+[2m2026-12-15T13:52:14.686754Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"eff_length" [3melapsed_s[0m[2m=[0m0.000120689
+[2m2026-12-15T13:52:14.918259Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"rad_finalize" [3melapsed_s[0m[2m=[0m0.23150045
+[2m2026-12-15T13:52:14.918683Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m writing results to results/salmon/snf2_3
+[2m2026-12-15T13:52:14.920483Z[0m [33m WARN[0m [2msalmon_core::libtype[0m[2m:[0m detected a *potential* strand bias > 1% in an unstranded protocol (strand_mapping_bias = 0.5199); see lib_format_counts.json for details
+[2m2026-12-15T13:52:14.937646Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.019388089
+[2m2026-12-15T13:52:14.937689Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m deterministic: mapped 1362125 / 1587731 fragments (85.79%); quantifying from intermediate RAD
+[2m2026-12-15T13:52:14.945465Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m quantifying from RAD (salmon SA), 6571 references
+[2m2026-12-15T13:52:14.945604Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m using fragment-length distribution baked in the RAD header
+[2m2026-12-15T13:52:14.945617Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m library format under `-l A`: U (baked in RAD header)
+[2m2026-12-15T13:52:14.945682Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m single-end fragment-length term: default prior widened to mean=250.0, sd=100.0 (pass --fldMean/--fldSD to use a known distribution as given)
+[2m2026-12-15T13:52:15.150458Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m mapped 1362125 / 1587731 fragments from RAD
+[2m2026-12-15T13:52:15.154550Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"rad_read" [3melapsed_s[0m[2m=[0m0.21684001
+[2m2026-12-15T13:52:15.170315Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m EM: 5612 connected components, each iterated until it converged (median 50 iterations, most 314)
+[2m2026-12-15T13:52:15.170336Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"em_bias" [3melapsed_s[0m[2m=[0m0.015788406
+[2m2026-12-15T13:52:15.170512Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"posterior" [3melapsed_s[0m[2m=[0m0.000175652
+[2m2026-12-15T13:52:15.184052Z[0m [33m WARN[0m [2msalmon_core::libtype[0m[2m:[0m detected a *potential* strand bias > 1% in an unstranded protocol (strand_mapping_bias = 0.5199); see lib_format_counts.json for details
+[2m2026-12-15T13:52:15.198012Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.027496148
+[2m2026-12-15T13:52:15.198206Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m 1587731 fragments from intermediate RAD, 1362125 quantified (85.79%); 8905 equivalence classes

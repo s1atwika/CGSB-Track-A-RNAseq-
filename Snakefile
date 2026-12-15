@@ -176,5 +176,6 @@ rule multiqc:
         multiqc results/trimmed results/salmon \
             --outdir results/multiqc \
             --filename multiqc_report.html \
+            --force \
             &> {log}
         """

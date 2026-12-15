@@ -129,20 +129,37 @@ It ran two jobs because upstream processing outputs were already
 available. Its log and default DESeq2 results are preserved in
 final_submission/parameter_experiments/default/.
 
-The repository includes the batch script, per-rule logs, MultiQC
-report, DAG and rulegraph in PDF and DOT formats.
+A subsequent version-compliant execution used Snakemake 9.24.0
+through the cgsb environment and run_snakemake_v9.sbatch.
 
-The full-run log confirms completion of all 29 steps but does not
-independently establish every parameter-file argument used at submission.
-The no-override default DESeq2 output is preserved separately.
+SLURM job 47206 executed 27 of 29 workflow steps, including the
+upstream processing and DESeq2 jobs. MultiQC completed, but generated
+multiqc_report_1.html because previous report files already existed.
+Snakemake expected results/multiqc/multiqc_report.html, so this
+filename collision caused job 47206 to exit unsuccessfully.
+
+The MultiQC rule was corrected to include the --force option.
+A Snakemake 9 dry-run then showed only two required jobs: multiqc
+and all. SLURM job 47207 executed these two jobs, generated the
+expected MultiQC HTML report, completed 2 of 2 steps, and exited
+successfully with exit code 0:0.
+
+Thus, the v9 workflow targets were completed across the two-job
+recovery sequence, rather than in one uninterrupted 29-step batch
+job. The v9 batch script and both SLURM logs are preserved in
+final_submission/evidence/.
+
+The repository also includes the original batch script, per-rule
+logs, MultiQC report, DAG and rulegraph in PDF and DOT formats.
 
 ## 7. Software version and limitations
 
-The recorded HPC execution used Snakemake 7.32.4. The assignment
-handout specifies Snakemake version 8 or later. This is an environment
-deviation; the recorded run is not claimed to have used version 8+.
-A version-compliant reproduction should create and validate a
-Snakemake 8+ environment and rerun the workflow.
+The initial full pipeline execution (SLURM job 47174) used
+Snakemake 7.32.4. The assignment handout specifies Snakemake 8 or
+later. A subsequent HPC execution used Snakemake 9.24.0, satisfying
+this version requirement. The v9 execution is documented above,
+including the MultiQC filename collision and successful recovery
+through SLURM job 47207.
 
 Other limitations include potential Salmon strand-bias warnings in
 all samples and the absence of sample labels on the PCA plot.
