@@ -1,0 +1,45 @@
+/dgxa_home/se24ucab010/miniconda3/envs/snakemake/lib/python3.10/site-packages/google/api_core/_python_version_support.py:223: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+Config file config.yaml is extended by additional config specified via the command line.
+Building DAG of jobs...
+Your conda installation is not configured to use strict channel priorities. This is however crucial for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job       count
+------  -------
+all           1
+deseq2        1
+total         2
+
+Select jobs to execute...
+/dgxa_home/se24ucab010/miniconda3/envs/snakemake/lib/python3.10/site-packages/stopit/__init__.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+[Tue Dec 15 17:41:52 2026]
+rule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, /dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Params have changed since last execution
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/f95f8521474a91ef5a25c48edfbc17ca_
+[Tue Dec 15 17:42:08 2026]
+Finished job 1.
+1 of 2 steps (50%) done
+Select jobs to execute...
+
+[Tue Dec 15 17:42:08 2026]
+localrule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/deseq2/volcano.pdf, results/deseq2/de_results.tsv, results/deseq2/pca.pdf
+    resources: tmpdir=/tmp
+
+[Tue Dec 15 17:42:08 2026]
+Finished job 0.
+2 of 2 steps (100%) done
+Complete log: .snakemake/log/2026-12-15T174149.219522.snakemake.log

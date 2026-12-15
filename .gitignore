@@ -1,16 +1,19 @@
-# Snakemake working files
-.snakemake/
+/.snakemake/
+/results/
+/results_default/
+/results_lfc1/
+/results_padj001/
+/results_padj001_corrected/
+/logs/
+/analysis/
+/samples.tsv
+/config_lfc1.yaml
+/my_params.yaml
+/my_params_lfc1.yaml
+/my_params_padj001.yaml
+/slurm-*.out
 
-# Intermediate pipeline outputs
-results/
-results_lfc1/
-logs/
-logs_lfc1/
-
-# SLURM output logs
-slurm-*.out
-
-# Temporary files
 *.tmp
 *.temp
 *~
+/logs_lfc1/

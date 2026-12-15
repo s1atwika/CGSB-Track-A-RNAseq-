@@ -1,0 +1,506 @@
+/dgxa_home/se24ucab010/miniconda3/envs/snakemake/lib/python3.10/site-packages/google/api_core/_python_version_support.py:223: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+Config file config.yaml is extended by additional config specified via the command line.
+Building DAG of jobs...
+Your conda installation is not configured to use strict channel priorities. This is however crucial for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Creating conda environment envs/deseq2.yaml...
+Downloading and installing remote packages.
+Environment for /dgxa_home/se24ucab010/rnaseq_snf2_project/envs/deseq2.yaml created (location: .snakemake/conda/f95f8521474a91ef5a25c48edfbc17ca_)
+Creating conda environment envs/salmon.yaml...
+Downloading and installing remote packages.
+Environment for /dgxa_home/se24ucab010/rnaseq_snf2_project/envs/salmon.yaml created (location: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_)
+Creating conda environment envs/qc.yaml...
+Downloading and installing remote packages.
+Environment for /dgxa_home/se24ucab010/rnaseq_snf2_project/envs/qc.yaml created (location: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_)
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job             count
+------------  -------
+all                 1
+deseq2              1
+fastp              12
+multiqc             1
+salmon_index        1
+salmon_quant       12
+tx2gene             1
+total              29
+
+Select jobs to execute...
+/dgxa_home/se24ucab010/miniconda3/envs/snakemake/lib/python3.10/site-packages/stopit/__init__.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+[Tue Dec 15 15:11:37 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_2.fastq.gz
+    output: results/trimmed/WT_2.fastq.gz, results/trimmed/WT_2.fastp.json, results/trimmed/WT_2.fastp.html
+    log: logs/fastp/WT_2.log
+    jobid: 6
+    reason: Missing output files: results/trimmed/WT_2.fastq.gz, results/trimmed/WT_2.fastp.json
+    wildcards: sample=WT_2
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 15:11:37 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_5.fastq.gz
+    output: results/trimmed/snf2_5.fastq.gz, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_5.fastp.html
+    log: logs/fastp/snf2_5.log
+    jobid: 24
+    reason: Missing output files: results/trimmed/snf2_5.fastq.gz, results/trimmed/snf2_5.fastp.json
+    wildcards: sample=snf2_5
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 15:11:37 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_4.fastq.gz
+    output: results/trimmed/snf2_4.fastq.gz, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_4.fastp.html
+    log: logs/fastp/snf2_4.log
+    jobid: 22
+    reason: Missing output files: results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_4.fastq.gz
+    wildcards: sample=snf2_4
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+
+[Tue Dec 15 15:11:37 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_3.fastq.gz
+    output: results/trimmed/snf2_3.fastq.gz, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_3.fastp.html
+    log: logs/fastp/snf2_3.log
+    jobid: 20
+    reason: Missing output files: results/trimmed/snf2_3.fastq.gz, results/trimmed/snf2_3.fastp.json
+    wildcards: sample=snf2_3
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:45 2026]
+Finished job 20.
+1 of 29 steps (3%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:45 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_7.fastq.gz
+    output: results/trimmed/snf2_7.fastq.gz, results/trimmed/snf2_7.fastp.json, results/trimmed/snf2_7.fastp.html
+    log: logs/fastp/snf2_7.log
+    jobid: 26
+    reason: Missing output files: results/trimmed/snf2_7.fastq.gz, results/trimmed/snf2_7.fastp.json
+    wildcards: sample=snf2_7
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:46 2026]
+Finished job 22.
+2 of 29 steps (7%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:46 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_1.fastq.gz
+    output: results/trimmed/WT_1.fastq.gz, results/trimmed/WT_1.fastp.json, results/trimmed/WT_1.fastp.html
+    log: logs/fastp/WT_1.log
+    jobid: 3
+    reason: Missing output files: results/trimmed/WT_1.fastp.json, results/trimmed/WT_1.fastq.gz
+    wildcards: sample=WT_1
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:47 2026]
+Finished job 6.
+3 of 29 steps (10%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:47 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_2.fastq.gz
+    output: results/trimmed/snf2_2.fastq.gz, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_2.fastp.html
+    log: logs/fastp/snf2_2.log
+    jobid: 18
+    reason: Missing output files: results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_2.fastq.gz
+    wildcards: sample=snf2_2
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:48 2026]
+Finished job 24.
+4 of 29 steps (14%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:48 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_1.fastq.gz
+    output: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_1.fastp.html
+    log: logs/fastp/snf2_1.log
+    jobid: 16
+    reason: Missing output files: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json
+    wildcards: sample=snf2_1
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:53 2026]
+Finished job 3.
+5 of 29 steps (17%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:53 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_6.fastq.gz
+    output: results/trimmed/WT_6.fastq.gz, results/trimmed/WT_6.fastp.json, results/trimmed/WT_6.fastp.html
+    log: logs/fastp/WT_6.log
+    jobid: 14
+    reason: Missing output files: results/trimmed/WT_6.fastq.gz, results/trimmed/WT_6.fastp.json
+    wildcards: sample=WT_6
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:56 2026]
+Finished job 18.
+6 of 29 steps (21%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:56 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_5.fastq.gz
+    output: results/trimmed/WT_5.fastq.gz, results/trimmed/WT_5.fastp.json, results/trimmed/WT_5.fastp.html
+    log: logs/fastp/WT_5.log
+    jobid: 12
+    reason: Missing output files: results/trimmed/WT_5.fastp.json, results/trimmed/WT_5.fastq.gz
+    wildcards: sample=WT_5
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:58 2026]
+Finished job 26.
+7 of 29 steps (24%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:58 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_3.fastq.gz
+    output: results/trimmed/WT_3.fastq.gz, results/trimmed/WT_3.fastp.json, results/trimmed/WT_3.fastp.html
+    log: logs/fastp/WT_3.log
+    jobid: 8
+    reason: Missing output files: results/trimmed/WT_3.fastq.gz, results/trimmed/WT_3.fastp.json
+    wildcards: sample=WT_3
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:11:59 2026]
+Finished job 16.
+8 of 29 steps (28%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:11:59 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_4.fastq.gz
+    output: results/trimmed/WT_4.fastq.gz, results/trimmed/WT_4.fastp.json, results/trimmed/WT_4.fastp.html
+    log: logs/fastp/WT_4.log
+    jobid: 10
+    reason: Missing output files: results/trimmed/WT_4.fastq.gz, results/trimmed/WT_4.fastp.json
+    wildcards: sample=WT_4
+    threads: 2
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+[Tue Dec 15 15:12:07 2026]
+Finished job 14.
+9 of 29 steps (31%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:07 2026]
+rule tx2gene:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/tx2gene.tsv
+    jobid: 27
+    reason: Missing output files: results/tx2gene.tsv
+    resources: tmpdir=/tmp
+
+[Tue Dec 15 15:12:08 2026]
+Finished job 27.
+10 of 29 steps (34%) done
+Select jobs to execute...
+[Tue Dec 15 15:12:08 2026]
+Finished job 12.
+11 of 29 steps (38%) done
+
+[Tue Dec 15 15:12:08 2026]
+rule salmon_index:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/salmon_index
+    log: logs/salmon_index.log
+    jobid: 4
+    reason: Missing output files: results/salmon_index
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:08 2026]
+Finished job 8.
+12 of 29 steps (41%) done
+[Tue Dec 15 15:12:10 2026]
+Finished job 4.
+13 of 29 steps (45%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:10 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_5.fastq.gz, results/salmon_index
+    output: results/salmon/WT_5/quant.sf, results/salmon/WT_5/aux_info/meta_info.json
+    log: logs/salmon/WT_5.log
+    jobid: 11
+    reason: Missing output files: results/salmon/WT_5/aux_info/meta_info.json, results/salmon/WT_5/quant.sf; Input files updated by another job: results/trimmed/WT_5.fastq.gz, results/salmon_index
+    wildcards: sample=WT_5
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:11 2026]
+Finished job 10.
+14 of 29 steps (48%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:11 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_4.fastq.gz, results/salmon_index
+    output: results/salmon/WT_4/quant.sf, results/salmon/WT_4/aux_info/meta_info.json
+    log: logs/salmon/WT_4.log
+    jobid: 9
+    reason: Missing output files: results/salmon/WT_4/quant.sf, results/salmon/WT_4/aux_info/meta_info.json; Input files updated by another job: results/trimmed/WT_4.fastq.gz, results/salmon_index
+    wildcards: sample=WT_4
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:12 2026]
+Finished job 11.
+15 of 29 steps (52%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:12 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_6.fastq.gz, results/salmon_index
+    output: results/salmon/WT_6/quant.sf, results/salmon/WT_6/aux_info/meta_info.json
+    log: logs/salmon/WT_6.log
+    jobid: 13
+    reason: Missing output files: results/salmon/WT_6/quant.sf, results/salmon/WT_6/aux_info/meta_info.json; Input files updated by another job: results/trimmed/WT_6.fastq.gz, results/salmon_index
+    wildcards: sample=WT_6
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:13 2026]
+Finished job 9.
+16 of 29 steps (55%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:13 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_1.fastq.gz, results/salmon_index
+    output: results/salmon/WT_1/quant.sf, results/salmon/WT_1/aux_info/meta_info.json
+    log: logs/salmon/WT_1.log
+    jobid: 2
+    reason: Missing output files: results/salmon/WT_1/aux_info/meta_info.json, results/salmon/WT_1/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/WT_1.fastq.gz
+    wildcards: sample=WT_1
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:14 2026]
+Finished job 13.
+17 of 29 steps (59%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:14 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_3.fastq.gz, results/salmon_index
+    output: results/salmon/WT_3/quant.sf, results/salmon/WT_3/aux_info/meta_info.json
+    log: logs/salmon/WT_3.log
+    jobid: 7
+    reason: Missing output files: results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_3/quant.sf; Input files updated by another job: results/trimmed/WT_3.fastq.gz, results/salmon_index
+    wildcards: sample=WT_3
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:15 2026]
+Finished job 2.
+18 of 29 steps (62%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:15 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_2.fastq.gz, results/salmon_index
+    output: results/salmon/WT_2/quant.sf, results/salmon/WT_2/aux_info/meta_info.json
+    log: logs/salmon/WT_2.log
+    jobid: 5
+    reason: Missing output files: results/salmon/WT_2/aux_info/meta_info.json, results/salmon/WT_2/quant.sf; Input files updated by another job: results/trimmed/WT_2.fastq.gz, results/salmon_index
+    wildcards: sample=WT_2
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:16 2026]
+Finished job 7.
+19 of 29 steps (66%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:16 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_7.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_7/quant.sf, results/salmon/snf2_7/aux_info/meta_info.json
+    log: logs/salmon/snf2_7.log
+    jobid: 25
+    reason: Missing output files: results/salmon/snf2_7/quant.sf, results/salmon/snf2_7/aux_info/meta_info.json; Input files updated by another job: results/trimmed/snf2_7.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_7
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:16 2026]
+Finished job 5.
+20 of 29 steps (69%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:16 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_5.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_5/quant.sf, results/salmon/snf2_5/aux_info/meta_info.json
+    log: logs/salmon/snf2_5.log
+    jobid: 23
+    reason: Missing output files: results/salmon/snf2_5/aux_info/meta_info.json, results/salmon/snf2_5/quant.sf; Input files updated by another job: results/trimmed/snf2_5.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_5
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:18 2026]
+Finished job 23.
+21 of 29 steps (72%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:18 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_4/quant.sf, results/salmon/snf2_4/aux_info/meta_info.json
+    log: logs/salmon/snf2_4.log
+    jobid: 21
+    reason: Missing output files: results/salmon/snf2_4/aux_info/meta_info.json, results/salmon/snf2_4/quant.sf; Input files updated by another job: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_4
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:18 2026]
+Finished job 25.
+22 of 29 steps (76%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:18 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_3.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_3/quant.sf, results/salmon/snf2_3/aux_info/meta_info.json
+    log: logs/salmon/snf2_3.log
+    jobid: 19
+    reason: Missing output files: results/salmon/snf2_3/quant.sf, results/salmon/snf2_3/aux_info/meta_info.json; Input files updated by another job: results/trimmed/snf2_3.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_3
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:20 2026]
+Finished job 19.
+23 of 29 steps (79%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:20 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_1/quant.sf, results/salmon/snf2_1/aux_info/meta_info.json
+    log: logs/salmon/snf2_1.log
+    jobid: 15
+    reason: Missing output files: results/salmon/snf2_1/aux_info/meta_info.json, results/salmon/snf2_1/quant.sf; Input files updated by another job: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_1
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:20 2026]
+Finished job 21.
+24 of 29 steps (83%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:20 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_2.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_2/quant.sf, results/salmon/snf2_2/aux_info/meta_info.json
+    log: logs/salmon/snf2_2.log
+    jobid: 17
+    reason: Missing output files: results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/snf2_2/quant.sf; Input files updated by another job: results/trimmed/snf2_2.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_2
+    threads: 4
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b69fad81968c5d6f2b61e01a52edcd1_
+[Tue Dec 15 15:12:22 2026]
+Finished job 15.
+25 of 29 steps (86%) done
+[Tue Dec 15 15:12:22 2026]
+Finished job 17.
+26 of 29 steps (90%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:22 2026]
+rule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, /dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Missing output files: results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/deseq2/de_results.tsv; Input files updated by another job: results/salmon/snf2_2/quant.sf, results/tx2gene.tsv, results/salmon/WT_3/quant.sf, results/salmon/snf2_7/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_4/quant.sf
+    resources: tmpdir=/tmp
+
+[Tue Dec 15 15:12:22 2026]
+rule multiqc:
+    input: results/trimmed/WT_1.fastp.json, results/trimmed/WT_2.fastp.json, results/trimmed/WT_3.fastp.json, results/trimmed/WT_4.fastp.json, results/trimmed/WT_5.fastp.json, results/trimmed/WT_6.fastp.json, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/WT_1/aux_info/meta_info.json, results/salmon/WT_2/aux_info/meta_info.json, results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_4/aux_info/meta_info.json, results/salmon/WT_5/aux_info/meta_info.json, results/salmon/WT_6/aux_info/meta_info.json, results/salmon/snf2_1/aux_info/meta_info.json, results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/snf2_3/aux_info/meta_info.json, results/salmon/snf2_4/aux_info/meta_info.json, results/salmon/snf2_5/aux_info/meta_info.json, results/salmon/snf2_7/aux_info/meta_info.json
+    output: results/multiqc/multiqc_report.html
+    log: logs/multiqc.log
+    jobid: 28
+    reason: Missing output files: results/multiqc/multiqc_report.html; Input files updated by another job: results/salmon/WT_5/aux_info/meta_info.json, results/salmon/WT_2/aux_info/meta_info.json, results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/WT_1/aux_info/meta_info.json, results/trimmed/WT_4.fastp.json, results/salmon/snf2_1/aux_info/meta_info.json, results/trimmed/WT_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/WT_5.fastp.json, results/salmon/snf2_5/aux_info/meta_info.json, results/trimmed/WT_6.fastp.json, results/salmon/snf2_7/aux_info/meta_info.json, results/salmon/snf2_3/aux_info/meta_info.json, results/salmon/snf2_4/aux_info/meta_info.json, results/trimmed/snf2_7.fastp.json, results/salmon/WT_4/aux_info/meta_info.json, results/trimmed/WT_2.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_3.fastp.json, results/salmon/WT_6/aux_info/meta_info.json, results/trimmed/WT_3.fastp.json, results/salmon/WT_3/aux_info/meta_info.json, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_4.fastp.json
+    resources: tmpdir=/tmp
+
+Activating conda environment: .snakemake/conda/3b8717445f223b8c7b404e1aa69aa2bd_
+Activating conda environment: .snakemake/conda/f95f8521474a91ef5a25c48edfbc17ca_
+[Tue Dec 15 15:12:25 2026]
+Finished job 28.
+27 of 29 steps (93%) done
+[Tue Dec 15 15:12:37 2026]
+Finished job 1.
+28 of 29 steps (97%) done
+Select jobs to execute...
+
+[Tue Dec 15 15:12:37 2026]
+localrule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html, results/deseq2/de_results.tsv
+    resources: tmpdir=/tmp
+
+[Tue Dec 15 15:12:37 2026]
+Finished job 0.
+29 of 29 steps (100%) done
+Complete log: .snakemake/log/2026-12-15T151018.346829.snakemake.log
